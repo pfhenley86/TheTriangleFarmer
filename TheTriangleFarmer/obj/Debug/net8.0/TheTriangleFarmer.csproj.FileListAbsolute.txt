@@ -1,0 +1,14 @@
+C:\Users\fordp\OneDrive\Documents\TrueCoders\TheTriangleFarmer\TheTriangleFarmer\bin\Debug\net8.0\TheTriangleFarmer.exe
+C:\Users\fordp\OneDrive\Documents\TrueCoders\TheTriangleFarmer\TheTriangleFarmer\bin\Debug\net8.0\TheTriangleFarmer.deps.json
+C:\Users\fordp\OneDrive\Documents\TrueCoders\TheTriangleFarmer\TheTriangleFarmer\bin\Debug\net8.0\TheTriangleFarmer.runtimeconfig.json
+C:\Users\fordp\OneDrive\Documents\TrueCoders\TheTriangleFarmer\TheTriangleFarmer\bin\Debug\net8.0\TheTriangleFarmer.dll
+C:\Users\fordp\OneDrive\Documents\TrueCoders\TheTriangleFarmer\TheTriangleFarmer\bin\Debug\net8.0\TheTriangleFarmer.pdb
+C:\Users\fordp\OneDrive\Documents\TrueCoders\TheTriangleFarmer\TheTriangleFarmer\obj\Debug\net8.0\TheTriangleFarmer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fordp\OneDrive\Documents\TrueCoders\TheTriangleFarmer\TheTriangleFarmer\obj\Debug\net8.0\TheTriangleFarmer.AssemblyInfoInputs.cache
+C:\Users\fordp\OneDrive\Documents\TrueCoders\TheTriangleFarmer\TheTriangleFarmer\obj\Debug\net8.0\TheTriangleFarmer.AssemblyInfo.cs
+C:\Users\fordp\OneDrive\Documents\TrueCoders\TheTriangleFarmer\TheTriangleFarmer\obj\Debug\net8.0\TheTriangleFarmer.csproj.CoreCompileInputs.cache
+C:\Users\fordp\OneDrive\Documents\TrueCoders\TheTriangleFarmer\TheTriangleFarmer\obj\Debug\net8.0\TheTriangleFarmer.dll
+C:\Users\fordp\OneDrive\Documents\TrueCoders\TheTriangleFarmer\TheTriangleFarmer\obj\Debug\net8.0\refint\TheTriangleFarmer.dll
+C:\Users\fordp\OneDrive\Documents\TrueCoders\TheTriangleFarmer\TheTriangleFarmer\obj\Debug\net8.0\TheTriangleFarmer.pdb
+C:\Users\fordp\OneDrive\Documents\TrueCoders\TheTriangleFarmer\TheTriangleFarmer\obj\Debug\net8.0\TheTriangleFarmer.genruntimeconfig.cache
+C:\Users\fordp\OneDrive\Documents\TrueCoders\TheTriangleFarmer\TheTriangleFarmer\obj\Debug\net8.0\ref\TheTriangleFarmer.dll
